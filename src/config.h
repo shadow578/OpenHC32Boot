@@ -3,7 +3,7 @@
 #include "config/boards.h"
 
 // configuration profile
-// one of [ TINY, SMALL, FULL ]
+// one of [ TINY, SMALL, FULL, KLIPPER ]
 // use SMALL unless you know what you're doing
 #ifndef CONFIG_PROFILE
   #define CONFIG_PROFILE CONFIG_PROFILE_SMALL

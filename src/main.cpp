@@ -135,8 +135,10 @@ int main()
     screenSerial.deinit();
   #endif
 
-  // restore the clock configuration
+  // set clock configuration for app.
+  // one of these is always a no-op, depending on the configuration.
   sysclock::restore();
+  sysclock::preconfigure_app_sysclk();
 
   // jump to the application
   leap::jump(APP_BASE_ADDRESS);

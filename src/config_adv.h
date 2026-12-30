@@ -50,6 +50,12 @@
 // path of the firmware update file. must be all uppercase
 //define FIRMWARE_UPDATE_FILE "FIRMWARE.BIN"
 
+// configure 200MHz system clock before jumping to the application
+// NOTE: with this set, system clock cannot be restored. SKIP_CLOCK_RESTORE will be forced to 1.
+// NOTE: this assumes a 8MHz XTAL is used.
+// possible values: [ 0, 1 ]
+//#define APP_PRECONFIGURE_SYSTEM_CLOCK 0
+
 // base address of the application
 //define APP_BASE_ADDRESS 0xC000ul
 
